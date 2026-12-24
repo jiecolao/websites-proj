@@ -1,0 +1,41 @@
+* {
+  margin-left: 10px;
+}
+
+.btns {
+  margin-top: 20px;
+  cursor: pointer;
+  transition-duration: 0.1s;
+}
+
+#b1 {
+  border-style: none;
+  border-radius: 50px;
+  background-color: rgb(60, 106, 204);
+  color: white;
+  width: 220px;
+  height: 40px;
+  font-weight: bold;
+  box-shadow: 5px 5px 10px rgba(60, 106, 204, 0.3);
+}
+
+#b1:active {
+  opacity: 0.5;
+}
+
+#b2 {
+  border-style: solid;
+  border-radius: 20px;
+  border-width: 2px;
+  border-color: rgb(60, 106, 204);
+  background-color: white;
+  color: rgb(60, 106, 204);
+  width: 80px;
+  height: 40px;
+  font-weight: bold;
+}
+
+#b2:hover {
+  color: white;
+  background-color: rgb(60, 106, 204);
+}
